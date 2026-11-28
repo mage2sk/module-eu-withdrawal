@@ -6,6 +6,8 @@ The module's configuration comments refer to Directive (EU) 2023/2673. The modul
 
 Product page: [Magento 2 EU Withdrawal Button](https://kishansavaliya.com/magento-2-eu-withdrawal.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Storefront entry points: a floating side button (left or right), a header link, a footer link and a "My withdrawals" link in the customer account navigation. Which ones appear is set in the configuration. On phones and tablets (up to 1024 px) the floating button is a 44 x 44 px icon on the shared bottom stack, and it hides while a menu, drawer, mini cart, search dropdown or modal is open and on the checkout page. Floating elements share one bottom stack per side: back-to-top sits at the bottom, the WhatsApp button above it, the EU withdrawal tab (phones and tablets) above that. Each element adds `--panth-bottom-bar-offset` (bottom notification bars), the slot variables `--panth-float-slot-btt-<side>` and `--panth-float-slot-wa-<side>` of the elements below it, and `--panth-float-edge` (24px, 16px below 768px).
