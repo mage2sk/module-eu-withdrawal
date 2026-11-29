@@ -32,7 +32,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 | Item | Supported |
 |---|---|
 | Magento Open Source / Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Hyva and Luma |
 
 Magento Composer constraints: `magento/framework >=103.0`, `magento/module-backend >=102.0`, `magento/module-store >=101.1`, `magento/module-sales >=103.0`, `magento/module-ui >=101.2`.
@@ -40,7 +40,7 @@ Magento Composer constraints: `magento/framework >=103.0`, `magento/module-backe
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1 to 8.4
+- PHP 8.1 to 8.5
 - `mage2kishan/module-core` `^1.0` (module `Panth_Core`), installed automatically by Composer
 - Magento cron running, for the batch processor
 - Working outgoing email, for the confirmation and notification emails
