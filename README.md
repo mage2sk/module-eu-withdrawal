@@ -257,6 +257,10 @@ The module has no uninstall script. After removal, the `panth_eu_withdrawal_requ
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-eu-withdrawal/issues](https://github.com/mage2sk/module-eu-withdrawal/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 See [USER_GUIDE.md](USER_GUIDE.md) for a configuration and usage guide.
